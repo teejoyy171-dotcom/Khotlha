@@ -1,0 +1,12 @@
+Khotlha Trading & Projects — static website ZIP
+
+Ready-built static website; index.html is at the archive root. No build step or backend server is required.
+
+Deploy with Vercel Drop:
+1. Open https://vercel.com/drop.
+2. Upload this ZIP file without extracting it.
+3. Follow the prompts to deploy.
+
+A deployment made without an account is temporary; claim it with a Vercel account before it expires. Later changes require another upload unless you connect the project to Git.
+
+Included pages: Home, Services, Projects, About, and Contact.
